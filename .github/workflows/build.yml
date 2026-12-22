@@ -12,8 +12,8 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 9.5.1
-      - run: gradle build
+      - run: gradle -p tiemen-events-mod build
       - uses: actions/upload-artifact@v4
         with:
           name: tiemen-events-jar
-          path: build/libs/*.jar
+          path: tiemen-events-mod/build/libs/*.jar
